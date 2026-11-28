@@ -5,7 +5,7 @@ blinker==1.9.0
 certifi==2026.2.25
 charset-normalizer==3.4.7
 click==8.1.8
-filelock==3.25.2
+filelock==4.2.1
 Flask==3.0.0
 flatbuffers==25.12.19
 fsspec==2026.3.0
